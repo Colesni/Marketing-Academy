@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketing Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <nav class="container">
+    <a href="#acasa" class="logo">
+      <div class="logo-icon">M</div>
+      Marketing <span>Academy</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Meniu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#acasa">Acasă</a></li>
+      <li><a href="#cursuri">Cursuri</a></li>
+      <li><a href="favorite.html">Favorite <span id="fav-count-badge">0</span></a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="acasa">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Platformă educațională</div>
+        <h1 class="hero-title">
+          Platformă de cursuri de <em>marketing</em>
+        </h1>
+        <p class="hero-sub">Învață marketing digital de la zero până la avansat. Cursuri practice, mentori cu experiență și certificări recunoscute.</p>
+        <div class="hero-actions">
+          <a href="#cursuri" class="btn btn-primary"><span>↓</span> Vezi cursurile</a>
+          <a href="#despre" class="btn btn-outline">Despre noi</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="stat-num">6+</div><div class="stat-lbl">Cursuri active</div></div>
+          <div class="stat"><div class="stat-num">1.2k</div><div class="stat-lbl">Studenți înscriși</div></div>
+          <div class="stat"><div class="stat-num">98%</div><div class="stat-lbl">Rata de satisfacție</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-decoration"></div>
+        <div class="hero-card">
+          <div class="hc-icon">📈</div>
+          <div class="hc-title">Google Ads</div>
+          <div class="hc-sub">Campanii de succes</div>
+        </div>
+        <div class="hero-card">
+          <div class="hc-icon">📱</div>
+          <div class="hc-title">Social Media</div>
+          <div class="hc-sub">Engagement & Growth</div>
+        </div>
+        <div class="hero-card">
+          <div class="hc-icon">🎯</div>
+          <div class="hc-title">Branding</div>
+          <div class="hc-sub">Identitate vizuală</div>
+        </div>
+        <div class="hero-card">
+          <div class="hc-icon">✉️</div>
+          <div class="hc-title">Email Marketing</div>
+          <div class="hc-sub">Conversii ridicate</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESPRE -->
+<section id="despre">
+  <div class="container">
+    <div class="despre-grid">
+      <div class="despre-text">
+        <p class="section-label">Despre platformă</p>
+        <h2 class="section-title">De ce să alegi Marketing Academy?</h2>
+        <p>Marketing Academy este o platformă educațională dedicată profesioniștilor care vor să stăpânească marketingul digital. Cursurile noastre sunt create de experți cu peste 10 ani de experiență și sunt actualizate constant pentru a reflecta cele mai noi tendințe din industrie.</p>
+        <ul class="beneficii">
+          <li>
+            <div class="beneficii-icon">🎓</div>
+            <div class="beneficii-content">
+              <strong>Curriculum actualizat</strong>
+              <span>Conținut actualizat trimestrial, aliniat cu tendințele actuale din marketing digital.</span>
+            </div>
+          </li>
+          <li>
+            <div class="beneficii-icon alt">🏆</div>
+            <div class="beneficii-content">
+              <strong>Certificare recunoscută</strong>
+              <span>Obții un certificat certificat apreciat de angajatori din industria de marketing.</span>
+            </div>
+          </li>
+          <li>
+            <div class="beneficii-icon alt2">🤝</div>
+            <div class="beneficii-content">
+              <strong>Comunitate activă</strong>
+              <span>Accesezi o rețea de peste 1.200 de studenți și profesioniști din domeniu.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="quote-card">
+        <p>Cursul de Google Ads m-a ajutat să îmi dublez clienții în doar 3 luni. Conținutul este practic, direct la subiect și aplicabil imediat.</p>
+        <div class="quote-author">
+          <div class="avatar">AM</div>
+          <div>
+            <div class="quote-name">Andrei Mihalcea</div>
+            <div class="quote-role">Freelancer PPC Specialist</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURSURI -->
+<section id="cursuri">
+  <div class="container">
+    <div class="cursuri-header">
+      <div>
+        <p class="section-label">Cursuri disponibile</p>
+        <h2 class="section-title">Alege ce vrei să înveți</h2>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Toate</button>
+        <button class="filter-btn" data-filter="Ads">Ads</button>
+        <button class="filter-btn" data-filter="Social Media">Social Media</button>
+        <button class="filter-btn" data-filter="Branding">Branding</button>
+        <button class="filter-btn" data-filter="Email">Email</button>
+        <button class="filter-btn" data-filter="SEO">SEO</button>
+        <button class="filter-btn" data-filter="Content">Content</button>
+      </div>
+    </div>
+
+    <div class="courses-grid" id="courses-grid">
+      <!-- Populated by JavaScript -->
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="section-label">Ia legătura</p>
+        <h2 class="section-title">Vorbim despre cursuri?</h2>
+        <p>Ai întrebări despre conținut, certificări sau prețuri? Scrie-ne și îți răspundem în maxim 24 de ore.</p>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📧</div>
+          <div class="contact-detail-text">
+            <strong>Email</strong>
+            <span>contact@marketingacademy.ro</span>
+            
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📞</div>
+          <div class="contact-detail-text">
+            <strong>Telefon</strong>
+            <span>+373 00000000</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📍</div>
+          <div class="contact-detail-text">
+            <strong>Locație</strong>
+            <span>Moldova, Chișinău</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="f-name">Numele tău</label>
+            <input type="text" id="f-name" placeholder="Ex: Ion Popescu" />
+            <p class="error-msg" id="err-name">Te rugăm să introduci numele tău.</p>
+          </div>
+          <div class="form-group">
+            <label for="f-email">Adresă de email</label>
+            <input type="email" id="f-email" placeholder="Ex: ion@email.com" />
+            <p class="error-msg" id="err-email">Introdu o adresă de email validă.</p>
+          </div>
+          <div class="form-group">
+            <label for="f-message">Mesajul tău</label>
+            <textarea id="f-message" rows="5" placeholder="Scrie mesajul tău aici..."></textarea>
+            <p class="error-msg" id="err-msg">Mesajul nu poate fi gol.</p>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            Trimite mesajul →
+          </button>
+          <div class="form-success" id="form-success">
+            ✅ Mesaj trimis cu succes! Te contactăm în curând.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Marketing <span>Academy</span></div>
+      <ul class="footer-links">
+        <li><a href="#acasa">Acasă</a></li>
+        <li><a href="#cursuri">Cursuri</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 Marketing Academy. Toate drepturile rezervate.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
